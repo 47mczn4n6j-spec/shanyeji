@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "关于我们" %} | 山野集{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+  <h1 class="mb-4">{% trans "关于山野集" %}</h1>
+  <p class="lead">{% trans "山野集，取意山林野趣，致力于将东方美学与地域文化带入现代日常生活。" %}</p>
+
+  <h3 class="mt-5">{% trans "品牌故事" %}</h3>
+  <p>{% trans "我们相信，好的设计源于土地的滋养。山野集从中国山川与人文中汲取灵感，用当代设计语言重新讲述东方故事。" %}</p>
+
+  <h3 class="mt-4">{% trans "设计理念" %}</h3>
+  <p>{% trans "克制、留白、温润。用最简洁的形式承载最深厚的文化。" %}</p>
+
+  <h3 class="mt-4">{% trans "团队介绍" %}</h3>
+  <p>{% trans "由境内外学生组成的跨文化团队，共同完成品牌从 0 到 1 的建设。" %}</p>
+</div>
+{% endblock %}

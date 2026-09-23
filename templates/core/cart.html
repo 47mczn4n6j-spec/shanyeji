@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "购物车" %} | 山野集{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+  <h1 class="mb-4">{% trans "购物车" %}</h1>
+  <table class="table align-middle">
+    <thead>
+      <tr>
+        <th>{% trans "商品" %}</th>
+        <th>{% trans "单价" %}</th>
+        <th>{% trans "数量" %}</th>
+        <th>{% trans "小计" %}</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>{% trans "示例商品" %}</td>
+        <td>¥199</td>
+        <td>
+          <button class="btn btn-sm btn-outline-secondary">-</button>
+          <span class="mx-2">1</span>
+          <button class="btn btn-sm btn-outline-secondary">+</button>
+        </td>
+        <td>¥199</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="text-end">
+    <h4>{% trans "合计" %}: ¥199</h4>
+    <button class="btn btn-dark btn-lg mt-2">{% trans "去结算" %}</button>
+  </div>
+</div>
+{% endblock %}

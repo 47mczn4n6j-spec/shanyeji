@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "产品列表" %} | 山野集{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+  <h1 class="mb-4">{% trans "全部产品" %}</h1>
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+    {% for product in products %}
+      <div class="col">
+        <div class="card h-100">
+          {% if product.image %}
+            <img src="{{ product.image.url }}" class="card-img-top" alt="{{ product.name }}">
+          {% endif %}
+          <div class="card-body">
+            <h5>{{ product.name }}</h5>
+            <p class="text-danger fw-bold">¥{{ product.price }}</p>
+            <a href="{% url 'product_detail' product.slug %}" class="btn btn-dark btn-sm">{% trans "查看详情" %}</a>
+          </div>
+        </div>
+      </div>
+    {% empty %}
+      <p class="text-muted">{% trans "暂无商品，请先到后台添加。" %}</p>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

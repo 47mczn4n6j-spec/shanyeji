@@ -1,0 +1,16 @@
+body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+.navbar-brand {
+    letter-spacing: 2px;
+}
+
+.card-img-top {
+    height: 240px;
+    object-fit: cover;
+}
+
+section h2 {
+    letter-spacing: 1px;
+}

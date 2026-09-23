@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+{% load static i18n %}
+
+{% block title %}山野集 | {% trans "首页" %}{% endblock %}
+
+{% block content %}
+<section class="py-5 text-center bg-light">
+  <div class="container">
+    <h1 class="display-4 fw-bold">{% trans "东方美学，山野之间" %}</h1>
+    <p class="lead text-muted">{% trans "面向 RCEP 区域的新消费品牌独立站" %}</p>
+    <a href="{% url 'product_list' %}" class="btn btn-dark btn-lg mt-2">{% trans "查看产品" %}</a>
+  </div>
+</section>
+
+<section class="container py-5">
+  <h2 class="mb-4">{% trans "爆款推荐" %}</h2>
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    {% for product in featured %}
+      <div class="col">
+        <div class="card h-100">
+          {% if product.image %}
+            <img src="{{ product.image.url }}" class="card-img-top" alt="{{ product.name }}">
+          {% endif %}
+          <div class="card-body">
+            <h5 class="card-title">{{ product.name }}</h5>
+            <p class="card-text text-danger fw-bold">¥{{ product.price }}</p>
+            <a href="{% url 'product_detail' product.slug %}" class="btn btn-outline-dark btn-sm">{% trans "查看详情" %}</a>
+          </div>
+        </div>
+      </div>
+    {% empty %}
+      <p class="text-muted">{% trans "暂无推荐商品，请先到后台添加。" %}</p>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="container pb-5">
+  <h2 class="mb-4">{% trans "品牌动态" %}</h2>
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    {% for post in latest_posts %}
+      <div class="col">
+        <div class="card h-100">
+          {% if post.cover %}
+            <img src="{{ post.cover.url }}" class="card-img-top" alt="{{ post.title }}">
+          {% endif %}
+          <div class="card-body">
+            <h5 class="card-title">{{ post.title }}</h5>
+            <p class="card-text text-muted">{{ post.summary|truncatechars:60 }}</p>
+            <a href="{% url 'post_detail' post.slug %}" class="btn btn-outline-secondary btn-sm">{% trans "阅读" %}</a>
+          </div>
+        </div>
+      </div>
+    {% empty %}
+      <p class="text-muted">{% trans "暂无动态。" %}</p>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% load i18n %}
+<footer class="bg-dark text-white mt-5 py-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <h5>山野集 SHANYEJI</h5>
+        <p class="text-white-50">{% trans "东方美学 · 地域文化 · 面向 RCEP" %}</p>
+      </div>
+      <div class="col-md-6">
+        <h5>{% trans "联系我们" %}</h5>
+        <form method="post" action="{% url 'contact' %}">
+          {% csrf_token %}
+          <input name="name" class="form-control mb-2" placeholder="{% trans '姓名' %}">
+          <input name="email" type="email" class="form-control mb-2" placeholder="{% trans '邮箱' %}">
+          <textarea name="message" class="form-control mb-2" rows="3" placeholder="{% trans '留言' %}"></textarea>
+          <button class="btn btn-light btn-sm">{% trans "提交" %}</button>
+        </form>
+      </div>
+    </div>
+    <p class="text-white-50 mt-4 mb-0">© 2026 山野集 · {% trans "课程项目演示用" %}</p>
+  </div>
+</footer>

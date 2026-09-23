@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{{ post.title }} | 山野集{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+  <h1>{{ post.title }}</h1>
+  <p class="text-muted">{{ post.created_at|date:"Y-m-d" }}</p>
+  {% if post.cover %}
+    <img src="{{ post.cover.url }}" class="img-fluid rounded my-3" alt="{{ post.title }}">
+  {% endif %}
+  <div>{{ post.content|linebreaks }}</div>
+</div>
+{% endblock %}

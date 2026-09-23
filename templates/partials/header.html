@@ -1,0 +1,33 @@
+{% load i18n %}
+<nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="{% url 'home' %}">山野集</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="{% url 'product_list' %}">{% trans "产品" %}</a></li>
+        <li class="nav-item"><a class="nav-link" href="{% url 'post_list' %}">{% trans "品牌动态" %}</a></li>
+        <li class="nav-item"><a class="nav-link" href="{% url 'about' %}">{% trans "关于我们" %}</a></li>
+        <li class="nav-item"><a class="nav-link" href="{% url 'cart' %}">{% trans "购物车" %}</a></li>
+      </ul>
+
+      <form action="{% url 'set_language' %}" method="post" class="d-flex">
+        {% csrf_token %}
+        <input name="next" type="hidden" value="{{ request.path }}">
+        {% get_current_language as LANGUAGE_CODE %}
+        {% get_available_languages as LANGUAGES %}
+        <select name="language" class="form-select form-select-sm" onchange="this.form.submit()">
+          {% for lang in LANGUAGES %}
+            <option value="{{ lang.0 }}" {% if lang.0 == LANGUAGE_CODE %}selected{% endif %}>
+              {{ lang.1 }}
+            </option>
+          {% endfor %}
+        </select>
+      </form>
+    </div>
+  </div>
+</nav>
