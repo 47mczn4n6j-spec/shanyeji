@@ -1,12 +1,18 @@
+import os
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = 'django-insecure-shanyaiji-dev-key-change-in-production'
 
-DEBUG = True
-
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
+# 自动判断：如果在 PythonAnywhere 云端，就开启生产环境配置
+if os.path.exists('/home/xiaoxiao/shanyeji'):
+    DEBUG = False
+    ALLOWED_HOSTS = ['xiaoxiao.pythonanywhere.com']
+else:
+    # 本地 Mac 环境
+    DEBUG = True
+    ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
 
 INSTALLED_APPS = [
     'django.contrib.admin',
