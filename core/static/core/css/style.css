@@ -6,11 +6,13 @@ body {
     letter-spacing: 2px;
 }
 
-.card-img-top {
-    height: 240px;
-    object-fit: cover;
-}
-
 section h2 {
     letter-spacing: 1px;
+}
+
+.card-img-top {
+    height: 240px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
 }
