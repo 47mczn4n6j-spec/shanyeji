@@ -1,0 +1,96 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ms\n"
+
+msgid "产品"
+msgstr "Produk"
+
+msgid "品牌动态"
+msgstr "Berita"
+
+msgid "关于我们"
+msgstr "Tentang Kami"
+
+msgid "购物车"
+msgstr "Troli"
+
+msgid "查看产品"
+msgstr "Lihat Produk"
+
+msgid "爆款推荐"
+msgstr "Produk Pilihan"
+msgid "查看详情"
+msgstr "Lihat Butiran"
+
+msgid "阅读"
+msgstr "Baca"
+
+msgid "联系我们"
+msgstr "Hubungi Kami"
+
+msgid "姓名"
+msgstr "Nama"
+
+msgid "邮箱"
+msgstr "E-mel"
+
+msgid "留言"
+msgstr "Mesej"
+
+msgid "提交"
+msgstr "Hantar"
+
+msgid "标准款"
+msgstr "Standard"
+
+msgid "礼盒装"
+msgstr "Kotak Hadiah"
+
+msgid "加入购物车"
+msgstr "Tambah ke Troli"
+
+msgid "全部产品"
+msgstr "Semua Produk"
+
+msgid "品牌故事"
+msgstr "Kisah Jenama"
+
+msgid "设计理念"
+msgstr "Falsafah Reka Bentuk"
+
+msgid "团队介绍"
+msgstr "Pengenalan Pasukan"
+
+msgid "合计"
+msgstr "Jumlah"
+
+msgid "去结算"
+msgstr "Checkout"
+
+msgid "示例商品"
+msgstr "Contoh Produk"
+
+msgid "单价"
+msgstr "Harga Seunit"
+
+msgid "数量"
+msgstr "Kuantiti"
+
+msgid "小计"
+msgstr "Subtotal"
+
+msgid "东方美学，山野之间"
+msgstr "Estetika Timur, Di Antara Gunung dan Alam Liar"
+
+msgid "面向 RCEP 区域的新消费品牌独立站"
+msgstr "Laman Web Jenama Baharu untuk RCEP"
+
+msgid "东方美学 · 地域文化 · 面向 RCEP"
+msgstr "Estetika Timur · Budaya Serantau · Untuk RCEP"
+
+msgid "课程项目演示用"
+msgstr "Untuk Demonstrasi Projek Kursus"
+
+msgid "首页"
+msgstr "Laman Utama"

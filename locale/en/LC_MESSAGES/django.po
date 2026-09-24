@@ -1,0 +1,97 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "产品"
+msgstr "Products"
+
+msgid "品牌动态"
+msgstr "News"
+
+msgid "关于我们"
+msgstr "About Us"
+
+msgid "购物车"
+msgstr "Cart"
+
+msgid "查看产品"
+msgstr "View Products"
+
+msgid "爆款推荐"
+msgstr "Featured"
+
+msgid "查看详情"
+msgstr "View Details"
+
+msgid "阅读"
+msgstr "Read"
+
+msgid "联系我们"
+msgstr "Contact Us"
+
+msgid "姓名"
+msgstr "Name"
+
+msgid "邮箱"
+msgstr "Email"
+
+msgid "留言"
+msgstr "Message"
+
+msgid "提交"
+msgstr "Submit"
+
+msgid "标准款"
+msgstr "Standard"
+
+msgid "礼盒装"
+msgstr "Gift Box"
+
+msgid "加入购物车"
+msgstr "Add to Cart"
+
+msgid "全部产品"
+msgstr "All Products"
+
+msgid "品牌故事"
+msgstr "Brand Story"
+
+msgid "设计理念"
+msgstr "Design Philosophy"
+
+msgid "团队介绍"
+msgstr "Our Team"
+
+msgid "合计"
+msgstr "Total"
+
+msgid "去结算"
+msgstr "Checkout"
+
+msgid "示例商品"
+msgstr "Sample Product"
+
+msgid "单价"
+msgstr "Price"
+
+msgid "数量"
+msgstr "Quantity"
+
+msgid "小计"
+msgstr "Subtotal"
+
+msgid "东方美学，山野之间"
+msgstr "Eastern Aesthetics, Between Mountains and Wilds"
+
+msgid "面向 RCEP 区域的新消费品牌独立站"
+msgstr "DTC Brand Website for RCEP Markets"
+
+msgid "东方美学 · 地域文化 · 面向 RCEP"
+msgstr "Eastern Aesthetics · Regional Culture · For RCEP"
+
+msgid "课程项目演示用"
+msgstr "For Course Project Demonstration"
+
+msgid "首页"
+msgstr "Home"

@@ -1,0 +1,97 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_Hant\n"
+
+msgid "产品"
+msgstr "產品"
+
+msgid "品牌动态"
+msgstr "品牌動態"
+
+msgid "关于我们"
+msgstr "關於我們"
+
+msgid "购物车"
+msgstr "購物車"
+
+msgid "查看产品"
+msgstr "查看產品"
+
+msgid "爆款推荐"
+msgstr "爆款推薦"
+
+msgid "查看详情"
+msgstr "查看詳情"
+
+msgid "阅读"
+msgstr "閱讀"
+
+msgid "联系我们"
+msgstr "聯繫我們"
+
+msgid "姓名"
+msgstr "姓名"
+
+msgid "邮箱"
+msgstr "郵箱"
+
+msgid "留言"
+msgstr "留言"
+
+msgid "提交"
+msgstr "提交"
+
+msgid "标准款"
+msgstr "標準款"
+
+msgid "礼盒装"
+msgstr "禮盒裝"
+
+msgid "加入购物车"
+msgstr "加入購物車"
+
+msgid "全部产品"
+msgstr "全部產品"
+
+msgid "品牌故事"
+msgstr "品牌故事"
+
+msgid "设计理念"
+msgstr "設計理念"
+
+msgid "团队介绍"
+msgstr "團隊介紹"
+
+msgid "合计"
+msgstr "合計"
+
+msgid "去结算"
+msgstr "去結算"
+
+msgid "示例商品"
+msgstr "示例商品"
+
+msgid "单价"
+msgstr "單價"
+
+msgid "数量"
+msgstr "數量"
+
+msgid "小计"
+msgstr "小計"
+
+msgid "东方美学，山野之间"
+msgstr "東方美學，山野之間"
+
+msgid "面向 RCEP 区域的新消费品牌独立站"
+msgstr "面向 RCEP 區域的新消費品牌獨立站"
+
+msgid "东方美学 · 地域文化 · 面向 RCEP"
+msgstr "東方美學 · 地域文化 · 面向 RCEP"
+
+msgid "课程项目演示用"
+msgstr "課程項目演示用"
+
+msgid "首页"
+msgstr "首頁"
