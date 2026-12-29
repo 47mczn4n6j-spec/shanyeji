@@ -5,7 +5,7 @@ services:
   - type: web
     name: shanyaiji
     runtime: python
-    buildCommand: pip install -r requirements.txt && python manage.py collectstatic --noinput && python manage.py migrate
+    buildCommand: bash build.sh
     startCommand: bash render_start.sh
     envVars:
       - key: DJANGO_SECRET_KEY
