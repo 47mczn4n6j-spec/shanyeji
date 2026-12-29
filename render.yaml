@@ -1,0 +1,14 @@
+# Render Blueprint 配置（可选）：
+# 仅当你用 Render 的 "Blueprint" 方式新建/重建服务时才会被读取。
+# 对已存在的 Web Service 不生效——现有服务直接在控制台改 Settings 即可。
+services:
+  - type: web
+    name: shanyaiji
+    runtime: python
+    buildCommand: pip install -r requirements.txt && python manage.py collectstatic --noinput && python manage.py migrate
+    startCommand: bash render_start.sh
+    envVars:
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DJANGO_ALLOWED_HOSTS
+        value: ""
