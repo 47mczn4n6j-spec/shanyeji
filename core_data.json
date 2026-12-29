@@ -1,0 +1,131 @@
+[
+{
+  "model": "core.category",
+  "pk": 1,
+  "fields": {
+    "name": "国潮舒适拖鞋"
+  }
+},
+{
+  "model": "core.product",
+  "pk": 1,
+  "fields": {
+    "category": 1,
+    "name": "山野系列·踏云履 · 烟霞粉",
+    "slug": "cloud-slipper-pink",
+    "price": "39.90",
+    "image": "products/1.jpg",
+    "description": "【山野系列·踏云履】烟霞粉 —— 温柔如霞，步步生莲。\r\n\r\n✨ 核心卖点：\r\n· 4.0软弹“踩屎感”：4cm加厚缓震，久走不累。\r\n· 高弹EVA一体成型：不易吸水闷汗，冲水即净。\r\n· 登山级防滑纹路：沾水也有强抓地力，浴室更安心。\r\n· 侧边镂空透气：减轻重量，加速沥干，不闷脚。\r\n· 静音不扰人：深夜起夜，不会吵到家人。\r\n\r\n🎨 配色美学：\r\n柔和不俗气，自带温婉气质，居家也有好气色。\r\n\r\n💡 温馨提示：\r\n新鞋轻微气味通风即可消散；脚偏宽建议选大一码。",
+    "is_featured": true,
+    "created_at": "2026-09-23T15:36:40.771Z"
+  }
+},
+{
+  "model": "core.product",
+  "pk": 2,
+  "fields": {
+    "category": 1,
+    "name": "山野系列·踏云履 · 曜石黑",
+    "slug": "cloud-slipper-black",
+    "price": "39.90",
+    "image": "products/Unknown.jpeg",
+    "description": "【山野系列·踏云履】曜石黑 —— 深邃如夜，百搭沉稳。\r\n\r\n✨ 核心卖点：\r\n· 4.0软弹“踩屎感”：4cm加厚缓震，久走不累。\r\n· 高弹EVA一体成型：不易吸水闷汗，冲水即净。\r\n· 登山级防滑纹路：沾水也有强抓地力，浴室更安心。\r\n· 侧边镂空透气：减轻重量，加速沥干，不闷脚。\r\n· 静音不扰人：深夜起夜，不会吵到家人。\r\n\r\n🎨 配色美学：\r\n经典百搭，耐脏实用，男生女生穿都显酷飒高级。\r\n\r\n💡 温馨提示：\r\n新鞋轻微气味通风即可消散；脚偏宽建议选大一码。",
+    "is_featured": true,
+    "created_at": "2026-09-23T15:38:01.938Z"
+  }
+},
+{
+  "model": "core.product",
+  "pk": 3,
+  "fields": {
+    "category": 1,
+    "name": "山野系列·踏云履 · 月光白",
+    "slug": "cloud-slipper-white",
+    "price": "39.90",
+    "image": "products/Unknown-10.jpeg",
+    "description": "【山野系列·踏云履】月光白 —— 皎洁如月，纯粹极简。\r\n\r\n✨ 核心卖点：\r\n· 4.0软弹“踩屎感”：4cm加厚缓震，久走不累。\r\n· 高弹EVA一体成型：不易吸水闷汗，冲水即净。\r\n· 登山级防滑纹路：沾水也有强抓地力，浴室更安心。\r\n· 侧边镂空透气：减轻重量，加速沥干，不闷脚。\r\n· 静音不扰人：深夜起夜，不会吵到家人。\r\n\r\n🎨 配色美学：\r\n干净清爽，百搭任何居家风格，尽显极简美学。\r\n\r\n💡 温馨提示：\r\n新鞋轻微气味通风即可消散；脚偏宽建议选大一码。",
+    "is_featured": true,
+    "created_at": "2026-09-23T15:39:28.758Z"
+  }
+},
+{
+  "model": "core.product",
+  "pk": 4,
+  "fields": {
+    "category": 1,
+    "name": "山野系列·踏云履 · 远山灰",
+    "slug": "cloud-slipper-grey",
+    "price": "39.90",
+    "image": "products/Unknown-2.jpeg",
+    "description": "【山野系列·踏云履】远山灰 —— 远山如黛，高级冷淡。\r\n\r\n✨ 核心卖点：\r\n· 4.0软弹“踩屎感”：4cm加厚缓震，久走不累。\r\n· 高弹EVA一体成型：不易吸水闷汗，冲水即净。\r\n· 登山级防滑纹路：沾水也有强抓地力，浴室更安心。\r\n· 侧边镂空透气：减轻重量，加速沥干，不闷脚。\r\n· 静音不扰人：深夜起夜，不会吵到家人。\r\n\r\n🎨 配色美学：\r\n自带高级冷淡风，耐看耐脏，呼应品牌“山野”的沉稳调性。\r\n\r\n💡 温馨提示：\r\n新鞋轻微气味通风即可消散；脚偏宽建议选大一码。",
+    "is_featured": true,
+    "created_at": "2026-09-23T15:40:09.651Z"
+  }
+},
+{
+  "model": "core.product",
+  "pk": 5,
+  "fields": {
+    "category": 1,
+    "name": "山野系列·踏云履 · 秋香黄",
+    "slug": "cloud-slipper-yellow",
+    "price": "39.90",
+    "image": "products/Unknown-5.jpeg",
+    "description": "【山野系列·踏云履】秋香黄 —— 暖阳入室，活力治愈。\r\n\r\n✨ 核心卖点：\r\n· 4.0软弹“踩屎感”：4cm加厚缓震，久走不累。\r\n· 高弹EVA一体成型：不易吸水闷汗，冲水即净。\r\n· 登山级防滑纹路：沾水也有强抓地力，浴室更安心。\r\n· 侧边镂空透气：减轻重量，加速沥干，不闷脚。\r\n· 静音不扰人：深夜起夜，不会吵到家人。\r\n\r\n🎨 配色美学：\r\n中国传统色彩，温暖治愈，为居家生活增添一抹亮色。\r\n\r\n💡 温馨提示：\r\n新鞋轻微气味通风即可消散；脚偏宽建议选大一码。",
+    "is_featured": true,
+    "created_at": "2026-09-23T15:40:43.218Z"
+  }
+},
+{
+  "model": "core.product",
+  "pk": 6,
+  "fields": {
+    "category": 1,
+    "name": "山野系列·踏云履 · 晴空蓝",
+    "slug": "cloud-slipper-blue",
+    "price": "39.90",
+    "image": "products/Unknown-8.jpeg",
+    "description": "【山野系列·踏云履】晴空蓝 —— 清透如洗，凉爽透气。\r\n\r\n✨ 核心卖点：\r\n· 4.0软弹“踩屎感”：4cm加厚缓震，久走不累。\r\n· 高弹EVA一体成型：不易吸水闷汗，冲水即净。\r\n· 登山级防滑纹路：沾水也有强抓地力，浴室更安心。\r\n· 侧边镂空透气：减轻重量，加速沥干，不闷脚。\r\n· 静音不扰人：深夜起夜，不会吵到家人。\r\n\r\n🎨 配色美学：\r\n自带清爽透气感，如水洗过后的天空，尤其适合夏日穿着。\r\n\r\n💡 温馨提示：\r\n新鞋轻微气味通风即可消散；脚偏宽建议选大一码。",
+    "is_featured": true,
+    "created_at": "2026-09-23T15:41:20.172Z"
+  }
+},
+{
+  "model": "core.product",
+  "pk": 7,
+  "fields": {
+    "category": 1,
+    "name": "山野系列·踏云履 · 竹影绿",
+    "slug": "cloud-slipper-green",
+    "price": "39.90",
+    "image": "products/Unknown-6.jpeg",
+    "description": "【山野系列·踏云履】竹影绿 —— 竹影婆娑，清雅自然。\r\n\r\n✨ 核心卖点：\r\n· 4.0软弹“踩屎感”：4cm加厚缓震，久走不累。\r\n· 高弹EVA一体成型：不易吸水闷汗，冲水即净。\r\n· 登山级防滑纹路：沾水也有强抓地力，浴室更安心。\r\n· 侧边镂空透气：减轻重量，加速沥干，不闷脚。\r\n· 静音不扰人：深夜起夜，不会吵到家人。\r\n\r\n🎨 配色美学：\r\n清雅自然，仿佛漫步竹林之间，完美承接东方美学与中式禅意。\r\n\r\n💡 温馨提示：\r\n新鞋轻微气味通风即可消散；脚偏宽建议选大一码。",
+    "is_featured": true,
+    "created_at": "2026-09-23T15:41:54.353Z"
+  }
+},
+{
+  "model": "core.post",
+  "pk": 1,
+  "fields": {
+    "title": "山野集正式上线：东方美学，山野之间",
+    "slug": "launch",
+    "cover": "",
+    "summary": "我们将东方美学与地域文化融入日常生活，正式推出全新独立站。",
+    "content": "山野集取意山林野趣。我们相信好的设计源于土地的滋养。今天，山野集独立站正式上线，面向 RCEP 区域市场，带来兼具颜值、脚感与实用性的全新单品。",
+    "created_at": "2026-09-23T16:53:03.801Z"
+  }
+},
+{
+  "model": "core.post",
+  "pk": 2,
+  "fields": {
+    "title": "新品首发：4.0踩屎感EVA厚底拖鞋",
+    "slug": "new-slipper",
+    "cover": "",
+    "summary": "4cm加厚缓震，侧边镂空透气，静音防滑。",
+    "content": "全新踏云履系列现已上线，提供烟霞粉、曜石黑、月光白等七种东方美学配色。高弹EVA一体成型，不易吸水闷汗，让居家生活更松弛。",
+    "created_at": "2026-09-23T16:53:43.799Z"
+  }
+}
+]

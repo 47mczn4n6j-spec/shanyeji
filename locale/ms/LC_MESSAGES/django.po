@@ -1,96 +1,198 @@
 msgid ""
 msgstr ""
-"Content-Type: text/plain; charset=UTF-8\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-18 01:44+0800\n"
 "Language: ms\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 
-msgid "产品"
-msgstr "Produk"
+#: templates/base.html:7
+msgid "山野集"
+msgstr ""
 
-msgid "品牌动态"
-msgstr "Berita"
-
+#: templates/core/about.html:4
 msgid "关于我们"
 msgstr "Tentang Kami"
 
-msgid "购物车"
-msgstr "Troli"
+#: templates/core/about.html:8
+msgid "关于山野集"
+msgstr ""
 
-msgid "查看产品"
-msgstr "Lihat Produk"
+#: templates/core/about.html:9
+msgid "山野集，取意山林野趣，致力于将东方美学与地域文化带入现代日常生活。"
+msgstr ""
 
-msgid "爆款推荐"
-msgstr "Produk Pilihan"
-msgid "查看详情"
-msgstr "Lihat Butiran"
-
-msgid "阅读"
-msgstr "Baca"
-
-msgid "联系我们"
-msgstr "Hubungi Kami"
-
-msgid "姓名"
-msgstr "Nama"
-
-msgid "邮箱"
-msgstr "E-mel"
-
-msgid "留言"
-msgstr "Mesej"
-
-msgid "提交"
-msgstr "Hantar"
-
-msgid "标准款"
-msgstr "Standard"
-
-msgid "礼盒装"
-msgstr "Kotak Hadiah"
-
-msgid "加入购物车"
-msgstr "Tambah ke Troli"
-
-msgid "全部产品"
-msgstr "Semua Produk"
-
+#: templates/core/about.html:11
 msgid "品牌故事"
 msgstr "Kisah Jenama"
 
+#: templates/core/about.html:12
+msgid ""
+"我们相信，好的设计源于土地的滋养。山野集从中国山川与人文中汲取灵感，用当代设"
+"计语言重新讲述东方故事。"
+msgstr ""
+
+#: templates/core/about.html:14
 msgid "设计理念"
 msgstr "Falsafah Reka Bentuk"
 
+#: templates/core/about.html:15
+msgid "克制、留白、温润。用最简洁的形式承载最深厚的文化。"
+msgstr ""
+
+#: templates/core/about.html:17
 msgid "团队介绍"
 msgstr "Pengenalan Pasukan"
 
-msgid "合计"
-msgstr "Jumlah"
+#: templates/core/about.html:18
+msgid "由境内外学生组成的跨文化团队，共同完成品牌从 0 到 1 的建设。"
+msgstr ""
 
-msgid "去结算"
-msgstr "Checkout"
+#: templates/core/cart.html:4 templates/core/cart.html:8
+msgid "购物车"
+msgstr "Troli"
 
-msgid "示例商品"
+#: templates/core/cart.html:12
+#, fuzzy
+#| msgid "示例商品"
+msgid "商品"
 msgstr "Contoh Produk"
 
+#: templates/core/cart.html:13
 msgid "单价"
 msgstr "Harga Seunit"
 
+#: templates/core/cart.html:14
 msgid "数量"
 msgstr "Kuantiti"
 
+#: templates/core/cart.html:15
 msgid "小计"
 msgstr "Subtotal"
 
+#: templates/core/cart.html:20
+msgid "示例商品"
+msgstr "Contoh Produk"
+
+#: templates/core/cart.html:32
+msgid "合计"
+msgstr "Jumlah"
+
+#: templates/core/cart.html:33
+msgid "去结算"
+msgstr "Checkout"
+
+#: templates/core/home.html:4
+msgid "首页"
+msgstr "Laman Utama"
+
+#: templates/core/home.html:9
 msgid "东方美学，山野之间"
 msgstr "Estetika Timur, Di Antara Gunung dan Alam Liar"
 
+#: templates/core/home.html:10
 msgid "面向 RCEP 区域的新消费品牌独立站"
 msgstr "Laman Web Jenama Baharu untuk RCEP"
 
+#: templates/core/home.html:11
+msgid "查看产品"
+msgstr "Lihat Produk"
+
+#: templates/core/home.html:16
+msgid "爆款推荐"
+msgstr "Produk Pilihan"
+
+#: templates/core/home.html:27 templates/core/product_list.html:19
+msgid "查看详情"
+msgstr "Lihat Butiran"
+
+#: templates/core/home.html:32
+msgid "暂无推荐商品，请先到后台添加。"
+msgstr ""
+
+#: templates/core/home.html:38 templates/core/post_list.html:4
+#: templates/core/post_list.html:8
+msgid "品牌动态"
+msgstr "Berita"
+
+#: templates/core/home.html:49 templates/core/post_list.html:20
+msgid "阅读"
+msgstr "Baca"
+
+#: templates/core/home.html:54 templates/core/post_list.html:25
+msgid "暂无动态。"
+msgstr ""
+
+#: templates/core/product_detail.html:21
+msgid "规格"
+msgstr ""
+
+#: templates/core/product_detail.html:23
+msgid "标准款"
+msgstr "Standard"
+
+#: templates/core/product_detail.html:24
+msgid "礼盒装"
+msgstr "Kotak Hadiah"
+
+#: templates/core/product_detail.html:28
+msgid "加入购物车"
+msgstr "Tambah ke Troli"
+
+#: templates/core/product_list.html:4
+msgid "产品列表"
+msgstr ""
+
+#: templates/core/product_list.html:8
+msgid "全部产品"
+msgstr "Semua Produk"
+
+#: templates/core/product_list.html:24
+msgid "暂无商品，请先到后台添加。"
+msgstr ""
+
+#: templates/partials/footer.html:7
 msgid "东方美学 · 地域文化 · 面向 RCEP"
 msgstr "Estetika Timur · Budaya Serantau · Untuk RCEP"
 
+#: templates/partials/footer.html:10
+msgid "联系我们"
+msgstr "Hubungi Kami"
+
+#: templates/partials/footer.html:13
+msgid "姓名"
+msgstr "Nama"
+
+#: templates/partials/footer.html:14
+msgid "邮箱"
+msgstr "E-mel"
+
+#: templates/partials/footer.html:15
+msgid "留言"
+msgstr "Mesej"
+
+#: templates/partials/footer.html:16
+msgid "提交"
+msgstr "Hantar"
+
+#: templates/partials/footer.html:20
 msgid "课程项目演示用"
 msgstr "Untuk Demonstrasi Projek Kursus"
 
-msgid "首页"
-msgstr "Laman Utama"
+#: templates/partials/header.html:11
+msgid "Products"
+msgstr ""
+
+#: templates/partials/header.html:12
+msgid "News"
+msgstr ""
+
+#: templates/partials/header.html:13
+msgid "About Us"
+msgstr ""
+
+#: templates/partials/header.html:14
+msgid "Cart"
+msgstr ""
+
+#~ msgid "产品"
+#~ msgstr "Produk"

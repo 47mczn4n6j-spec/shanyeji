@@ -1,33 +1,65 @@
 {% load i18n %}
-<nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
-  <div class="container">
-    <a class="navbar-brand fw-bold" href="{% url 'home' %}">山野集</a>
+{% get_current_language as CURRENT_LANG %}
 
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+<nav class="navbar navbar-expand-lg bg-light border-bottom">
+    <div class="container">
+        <!-- 品牌 Logo -->
+        <a class="navbar-brand fw-bold" href="/">
+            {% if CURRENT_LANG == 'en' %}ShanYeJi{% elif CURRENT_LANG == 'ms' %}ShanYeJi{% else %}山野集{% endif %}
+        </a>
 
-    <div class="collapse navbar-collapse" id="navMain">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item"><a class="nav-link" href="{% url 'product_list' %}">{% trans "产品" %}</a></li>
-        <li class="nav-item"><a class="nav-link" href="{% url 'post_list' %}">{% trans "品牌动态" %}</a></li>
-        <li class="nav-item"><a class="nav-link" href="{% url 'about' %}">{% trans "关于我们" %}</a></li>
-        <li class="nav-item"><a class="nav-link" href="{% url 'cart' %}">{% trans "购物车" %}</a></li>
-      </ul>
+        <!-- 导航链接 -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" href="/{{ CURRENT_LANG }}/products/">
+                        {% if CURRENT_LANG == 'zh-hans' %}产品
+                        {% elif CURRENT_LANG == 'zh-hant' %}產品
+                        {% elif CURRENT_LANG == 'ms' %}Produk
+                        {% else %}Products{% endif %}
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/{{ CURRENT_LANG }}/posts/">
+                        {% if CURRENT_LANG == 'zh-hans' %}动态
+                        {% elif CURRENT_LANG == 'zh-hant' %}動態
+                        {% elif CURRENT_LANG == 'ms' %}Berita
+                        {% else %}News{% endif %}
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/{{ CURRENT_LANG }}/about/">
+                        {% if CURRENT_LANG == 'zh-hans' %}关于我们
+                        {% elif CURRENT_LANG == 'zh-hant' %}關於我們
+                        {% elif CURRENT_LANG == 'ms' %}Tentang Kami
+                        {% else %}About Us{% endif %}
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/{{ CURRENT_LANG }}/cart/">
+                        {% if CURRENT_LANG == 'zh-hans' %}购物车
+                        {% elif CURRENT_LANG == 'zh-hant' %}購物車
+                        {% elif CURRENT_LANG == 'ms' %}Troli
+                        {% else %}Cart{% endif %}
+                    </a>
+                </li>
+            </ul>
 
-      <form action="{% url 'set_language' %}" method="post" class="d-flex">
-        {% csrf_token %}
-        <input name="next" type="hidden" value="{{ request.path }}">
-        {% get_current_language as LANGUAGE_CODE %}
-        {% get_available_languages as LANGUAGES %}
-        <select name="language" class="form-select form-select-sm" onchange="this.form.submit()">
-          {% for lang in LANGUAGES %}
-            <option value="{{ lang.0 }}" {% if lang.0 == LANGUAGE_CODE %}selected{% endif %}>
-              {{ lang.1 }}
-            </option>
-          {% endfor %}
-        </select>
-      </form>
+            <!-- 语言切换下拉菜单 -->
+            <form action="{% url 'set_language' %}" method="post" class="d-flex align-items-center">
+                {% csrf_token %}
+                <input name="next" type="hidden" value="{{ request.get_full_path }}">
+
+                <select name="language" class="form-select form-select-sm" onchange="this.form.submit()" style="width: auto;">
+                    {% get_available_languages as LANGUAGES %}
+                    {% get_language_info_list for LANGUAGES as languages %}
+                    {% for language in languages %}
+                        <option value="{{ language.code }}"{% if language.code == CURRENT_LANG %} selected{% endif %}>
+                            {{ language.name_local }}
+                        </option>
+                    {% endfor %}
+                </select>
+            </form>
+        </div>
     </div>
-  </div>
 </nav>

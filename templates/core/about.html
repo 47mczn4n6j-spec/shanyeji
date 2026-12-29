@@ -5,7 +5,7 @@
 
 {% block content %}
 <div class="container py-5">
-  <h1 class="mb-4">{% trans "关于山野集" %}</h1>
+  <h1 class="mb-4">{% if LANGUAGE_CODE == 'en' %}About Shanyaji{% else %}关于山野集{% endif %}</h1>
   <p class="lead">{% trans "山野集，取意山林野趣，致力于将东方美学与地域文化带入现代日常生活。" %}</p>
 
   <h3 class="mt-5">{% trans "品牌故事" %}</h3>
